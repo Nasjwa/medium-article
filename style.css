@@ -1,0 +1,65 @@
+/* Reset some defaults */
+body {
+  margin: 0;
+  font-family: "Lora", serif;
+  color: #333;
+  line-height: 1.6;
+}
+
+h1, h2 {
+  font-family: "Montserrat", sans-serif;
+  margin-top: 0;
+}
+
+/* Banner section */
+.banner {
+  background-image: url("images/image1.jpg");
+  background-size: cover;   /* make image cover entire banner */
+  background-position: center;
+  color: white;
+  padding: 120px 0;
+  text-align: center;
+}
+
+/* Container */
+.container {
+  max-width: 900px;       /* desktop width */
+  margin: 0 auto;
+  padding: 0 15px;        /* small padding for mobile */
+}
+
+/* Medium-style link */
+.link-medium {
+  color: #1a8917;
+  text-decoration: none;
+  font-weight: bold;
+}
+.link-medium:hover {
+  text-decoration: underline;
+}
+
+/* Responsive containers (Bootstrap-like breakpoints) */
+@media (max-width: 1200px) {
+  .container {
+    max-width: 1000px;
+  }
+}
+
+@media (max-width: 992px) {
+  .container {
+    max-width: 700px;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    max-width: 500px;
+  }
+}
+
+@media (max-width: 576px) {
+  .container {
+    max-width: 100%;
+    padding: 0 10px;
+  }
+}
